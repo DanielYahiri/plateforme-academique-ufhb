@@ -8,3 +8,7 @@
 *webscrap*
 *Python_avanc*
 
+
+# IDE
+.idea/
+*.code-workspace
